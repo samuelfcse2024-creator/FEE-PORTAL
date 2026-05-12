@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fee Management System - Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #f0f4ff, #d0e0ff);
+    }
+
+    .container {
+      width: 950px; /* wider container */
+      height: 550px;
+      display: flex;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 50px rgba(0,0,0,0.15);
+      background: #ffffff;
+      animation: fadeIn 1s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px);}
+      to { opacity: 1; transform: translateY(0);}
+    }
+
+    .left {
+      flex: 1;
+      background: #0047ab;
+      color: #fff;
+      padding: 60px 50px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      position: relative;
+    }
+
+    .left h1 {
+      font-size: 38px;
+      margin-bottom: 15px;
+    }
+
+    .left p {
+      font-size: 16px;
+      margin-bottom: 30px;
+      opacity: 0.9;
+    }
+
+    .left img.logo {
+      width: 140px;
+      margin-bottom: 25px;
+    }
+
+    .illustration {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      width: 55%;
+      max-width: 220px;
+      opacity: 0.9;
+    }
+
+.right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f9fbff;
+}
+
+
+  .login-card {
+  width: 100%;
+  max-width: 460px;
+  background: #ffffff;
+  padding: 50px 45px;   /* REAL SPACE */
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  box-shadow: 0 20px 60px rgba(0, 71, 171, 0.12);
+}
+
+    @keyframes slideIn {
+      from { transform: translateX(50px); opacity: 0;}
+      to { transform: translateX(0); opacity: 1;}
+    }
+
+    .login-card h2 {
+      text-align: center;
+      color: #0047ab;
+      font-weight: 700;
+      margin-bottom: 10px;
+      font-size: 26px;
+    }
+.login-card input {
+  width: 100%;
+  padding: 20px 22px;
+  border: 1.5px solid #d0d7e5;
+  border-radius: 12px;
+  font-size: 16px;
+  margin: 14px 0;   /* ðŸ”¥ THIS IS THE KEY */
+}
+
+
+
+    .login-card input:focus {
+      border-color: #0047ab;
+      box-shadow: 0 0 15px rgba(0,71,171,0.3);
+      outline: none;
+    }
+
+.login-card button {
+  width: 100%;
+  padding: 18px;
+  background: #0047ab;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 18px;
+}
+
+
+
+    .login-card button:hover {
+      background: #0066ff;
+      box-shadow: 0 6px 20px rgba(0,71,171,0.3);
+    }
+
+    .login-card .footer {
+      text-align: center;
+      font-size: 13px;
+      color: #888;
+      margin-top: 10px;
+    }
+
+    @media(max-width: 1000px){
+      .container {
+        flex-direction: column;
+        height: auto;
+      }
+      .left, .right {
+        width: 100%;
+        flex: none;
+        padding: 40px;
+      }
+      .illustration {
+        position: relative;
+        width: 80%;
+        margin-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="left">
+      <img src="logo.png" alt="Logo" class="logo">
+      <h1>Fee Management System</h1>
+      <p>Student & Admin Portal</p>
+      <!-- <img src="https://img.freepik.com/free-vector/student-using-laptop-cartoon-illustration_74855-6185.jpg" class="illustration" alt="Illustration"> -->
+    </div>
+    <div class="right">
+      <div class="login-card">
+        <h2>Login</h2>
+        <form action="login.php" method="POST">
+          <input type="text" name="username" placeholder="Roll Number / Admin" required>
+          <input type="text" name="dob" placeholder="Date of Birth (DD/MM/YYYY)" required>
+          <button type="submit">Login</button>
+        </form>
+        <div class="footer">College Fee Portal</div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
